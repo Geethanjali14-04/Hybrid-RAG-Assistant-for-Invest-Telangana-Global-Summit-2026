@@ -123,3 +123,28 @@ Alternatively, use the sidebar button to build or rebuild the knowledge base.
 - The baseline uses text extraction; scanned PDFs would need OCR.
 - Check model availability for your Google AI Studio account if a model name
   has changed.
+  ## 9. Self Attention Review & Future Improvements
+
+### Review Feedback
+
+The project received positive feedback for its modular architecture, clear separation of components, PDF processing, and hybrid retrieval approach using BM25, dense vector search, and Reciprocal Rank Fusion (RRF).
+
+### Areas for Improvement
+
+- **Security:** Improve API key protection and secure handling of sensitive information.
+- **Error Handling:** Add specific exception handling for network failures, file operations, and invalid PDFs.
+- **Code Optimization:** Improve document chunking and embedding generation efficiency.
+- **Performance Optimization:** Explore hierarchical retrieval and attention-based techniques for large documents.
+- **Retrieval Accuracy:** Experiment with chunk sizes, overlap values, and ranking strategies to improve answer relevance.
+
+### Future Scope
+
+- Add support for multiple PDF documents.
+- Improve retrieval accuracy and response quality.
+- Add OCR support for scanned PDF documents.
+- Implement retrieval evaluation and performance monitoring.
+- Explore advanced reranking techniques.
+
+### Conclusion
+
+The Telangana Global Summit 2026 Hybrid RAG application successfully combines keyword-based and semantic retrieval to generate context-aware answers from PDF documents with source page references. The project provides a strong foundation for further improvements in accuracy, scalability, and performance.
